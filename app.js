@@ -569,7 +569,7 @@ function homeView() {
   let projectsCardsHTML = PORTFOLIO_DATA.slice(0, 3).map((p, idx) => `
     <div class="liquid-portfolio-card animate-slide-up" style="animation-delay: ${(idx % 3) * 0.15}s" data-cat="${p.category}" onclick="window.location.hash = 'portfolio/${p.id}'">
       <!-- Full-bleed background image -->
-      <img src="${p.image}" class="liquid-portfolio-image" alt="${p.title}">
+      <img src="${p.image}" class="liquid-portfolio-image" alt="${p.title}" loading="lazy">
       
       <!-- Gradient overlay -->
       <div class="liquid-portfolio-overlay-gradient"></div>
@@ -998,7 +998,7 @@ function homeView() {
                 <p class="testimonial-content">"Rifshin Technologies built our SaaS product from scratch. Their clean architecture and fast database structuring allowed us to scale to 50k users in 3 months without a single outage. Outstanding communication."</p>
                 <div class="testimonial-user">
                   <div class="user-avatar-wrapper">
-                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=80" alt="Sarah Connor" class="testimonial-user-img">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=80" alt="Sarah Connor" class="testimonial-user-img" loading="lazy">
                   </div>
                   <div class="testimonial-user-info">
                     <h5>Sarah Connor</h5>
@@ -1011,7 +1011,7 @@ function homeView() {
                 <p class="testimonial-content">"Our checkout conversions spiked 45% after Rifshin Technologies transformed our old WordPress shop into a Headless Next.js storefront. Their attention to performance, SEO, and visual excellence is Stripe-level."</p>
                 <div class="testimonial-user">
                   <div class="user-avatar-wrapper">
-                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&q=80" alt="Marcus Evans" class="testimonial-user-img">
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&q=80" alt="Marcus Evans" class="testimonial-user-img" loading="lazy">
                   </div>
                   <div class="testimonial-user-info">
                     <h5>Marcus Evans</h5>
@@ -1024,7 +1024,7 @@ function homeView() {
                 <p class="testimonial-content">"The ledger API and secure Django gateways delivered by Rifshin Tech are incredibly robust. Our transaction processing speed doubled, and we achieved a flawless 99.999% SLA uptime."</p>
                 <div class="testimonial-user">
                   <div class="user-avatar-wrapper">
-                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=100&q=80" alt="Chen Wei" class="testimonial-user-img">
+                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=100&q=80" alt="Chen Wei" class="testimonial-user-img" loading="lazy">
                   </div>
                   <div class="testimonial-user-info">
                     <h5>Chen Wei</h5>
@@ -1472,7 +1472,7 @@ function portfolioView() {
   let listHTML = PORTFOLIO_DATA.map((p, idx) => `
     <div class="liquid-portfolio-card animate-slide-up" style="animation-delay: ${(idx % 3) * 0.1}s" data-cat="${p.category}" onclick="window.location.hash = 'portfolio/${p.id}'">
       <!-- Full-bleed background image -->
-      <img src="${p.image}" class="liquid-portfolio-image" alt="${p.title}">
+      <img src="${p.image}" class="liquid-portfolio-image" alt="${p.title}" loading="lazy">
       
       <!-- Gradient overlay -->
       <div class="liquid-portfolio-overlay-gradient"></div>
