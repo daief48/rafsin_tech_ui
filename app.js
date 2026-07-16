@@ -1077,7 +1077,7 @@ function homeView() {
         <p>Connect with our solutions engineers to scope your project. Get a complete execution plan and free cost estimation within 48 hours.</p>
         <div class="hero-ctas" style="margin-top: 1rem;">
           <a href="#contact" class="btn btn-primary" style="box-shadow: 0 4px 15px rgba(99, 102, 241, 0.3);">Book a Consultation</a>
-          <a href="https://wa.me/8801521204485" target="_blank" class="btn btn-secondary" style="background: rgba(255,255,255,0.05); border-color: rgba(255,255,255,0.15); color: var(--text-main);"><i class="bx bxl-whatsapp"></i> Chat on WhatsApp</a>
+          <a href="https://wa.me/971523787068" target="_blank" class="btn btn-secondary" style="background: rgba(255,255,255,0.05); border-color: rgba(255,255,255,0.15); color: var(--text-main);"><i class="bx bxl-whatsapp"></i> Chat on WhatsApp</a>
         </div>
       </div>
     </section>
@@ -1488,7 +1488,7 @@ function serviceDetailView(id) {
             <p style="margin-bottom: 2rem; font-size: 1rem; color: var(--text-muted); line-height: 1.6;">Speak directly to our technology leads to outline scope, timelines, and costs for your custom ${service.name} build.</p>
             <div class="flex-column" style="gap: 1rem;">
                <a href="#contact" class="btn btn-primary" style="width: 100%; text-align: center; justify-content: center; border-radius: 12px; padding: 1rem;">Get a Free Blueprint</a>
-               <a href="https://wa.me/8801521204485" target="_blank" class="btn btn-secondary glass-btn" style="width: 100%; text-align: center; justify-content: center; border-radius: 12px; padding: 1rem;"><i class="bx bxl-whatsapp" style="font-size: 1.25rem;"></i> Chat on WhatsApp</a>
+               <a href="https://wa.me/971523787068" target="_blank" class="btn btn-secondary glass-btn" style="width: 100%; text-align: center; justify-content: center; border-radius: 12px; padding: 1rem;"><i class="bx bxl-whatsapp" style="font-size: 1.25rem;"></i> Chat on WhatsApp</a>
             </div>
             <p style="text-align: center; font-size: 0.8rem; color: var(--text-muted); margin-top: 1.5rem; display: flex; align-items: center; justify-content: center; gap: 0.4rem;">
                <i class="bx bx-check-shield text-gradient"></i> NDA Protected
