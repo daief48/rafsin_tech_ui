@@ -1204,8 +1204,9 @@ function aboutView() {
           <h2 style="font-size: 3rem;">Leadership Team</h2>
         </div>
         
-        <div style="margin-top: 3rem; display: flex; flex-wrap: wrap; gap: 1.5rem; justify-content: center;">
-          <div class="profile-card group animate-slide-up" style="animation-delay: 0.1s; position: relative; width: calc(25% - 1.125rem); min-width: 250px;">
+        <div class="team-slider" style="margin-top: 3rem;">
+          <div class="team-track" id="team-track">
+          <div class="profile-card group animate-slide-up" style="animation-delay: 0.1s; position: relative;">
             <div class="profile-img-wrapper" style="overflow: hidden; border-radius: 24px; position: relative; margin-bottom: 1.5rem; aspect-ratio: 1/1;">
               <div class="overlay" style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent); z-index: 1; opacity: 0.6; transition: opacity 0.3s ease;"></div>
               <img src="ceo.jpeg" alt="Md. Rahimul Islam Rifat" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.7s ease; filter: grayscale(20%);" class="profile-img">
@@ -1223,7 +1224,7 @@ function aboutView() {
             </div>
           </div>
 
-          <div class="profile-card group animate-slide-up" style="animation-delay: 0.2s; position: relative; width: calc(25% - 1.125rem); min-width: 250px;">
+          <div class="profile-card group animate-slide-up" style="animation-delay: 0.2s; position: relative;">
             <div class="profile-img-wrapper" style="overflow: hidden; border-radius: 24px; position: relative; margin-bottom: 1.5rem; aspect-ratio: 1/1;">
               <div class="overlay" style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent); z-index: 1; opacity: 0.6; transition: opacity 0.3s ease;"></div>
               <img src="h.jpeg" alt="Samiul Alam Himel" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.7s ease; filter: grayscale(20%);" class="profile-img">
@@ -1241,7 +1242,7 @@ function aboutView() {
             </div>
           </div>
 
-          <div class="profile-card group animate-slide-up" style="animation-delay: 0.3s; position: relative; width: calc(25% - 1.125rem); min-width: 250px;">
+          <div class="profile-card group animate-slide-up" style="animation-delay: 0.3s; position: relative;">
             <div class="profile-img-wrapper" style="overflow: hidden; border-radius: 24px; position: relative; margin-bottom: 1.5rem; aspect-ratio: 1/1;">
               <div class="overlay" style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent); z-index: 1; opacity: 0.6; transition: opacity 0.3s ease;"></div>
               <img src="images/team/jubair-islam-daief.jpg" onerror="this.onerror=null;this.src='https://ui-avatars.com/api/?name=Jubair+Islam+Daief&size=400&background=1e293b&color=34d399&bold=true';" alt="Jubair Islam Daief" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.7s ease; filter: grayscale(20%);" class="profile-img">
@@ -1259,10 +1260,10 @@ function aboutView() {
             </div>
           </div>
 
-          <div class="profile-card group animate-slide-up" style="animation-delay: 0.4s; position: relative; width: calc(25% - 1.125rem); min-width: 250px;">
+          <div class="profile-card group animate-slide-up" style="animation-delay: 0.4s; position: relative;">
             <div class="profile-img-wrapper" style="overflow: hidden; border-radius: 24px; position: relative; margin-bottom: 1.5rem; aspect-ratio: 1/1;">
               <div class="overlay" style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent); z-index: 1; opacity: 0.6; transition: opacity 0.3s ease;"></div>
-              <img src="images/team/rabita-bhuiyan-oyshi.jpg" onerror="this.onerror=null;this.src='https://ui-avatars.com/api/?name=Rabita+Bhuiyan+Oyshi&size=400&background=1e293b&color=f472b6&bold=true';" alt="Rabita Bhuiyan Oyshi" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.7s ease; filter: grayscale(20%);" class="profile-img">
+              <img src="tea1.jpeg" alt="Rabita Bhuiyan Oyshi" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.7s ease; filter: grayscale(20%);" class="profile-img">
               <div class="social-links" style="position: absolute; bottom: -50px; left: 0; right: 0; display: flex; justify-content: center; gap: 1rem; z-index: 2; transition: bottom 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);">
                  <a href="mailto:rabitabhuiyan38@gmail.com" class="social-icon" title="Email"><i class="bx bx-envelope"></i></a>
                  <a href="https://wa.me/8801971644093" target="_blank" rel="noopener" class="social-icon" title="WhatsApp"><i class="bx bxl-whatsapp"></i></a>
@@ -1277,7 +1278,7 @@ function aboutView() {
             </div>
           </div>
 
-          <div class="profile-card group animate-slide-up" style="animation-delay: 0.5s; position: relative; width: calc(25% - 1.125rem); min-width: 250px;">
+          <div class="profile-card group animate-slide-up" style="animation-delay: 0.5s; position: relative;">
             <div class="profile-img-wrapper" style="overflow: hidden; border-radius: 24px; position: relative; margin-bottom: 1.5rem; aspect-ratio: 1/1;">
               <div class="overlay" style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent); z-index: 1; opacity: 0.6; transition: opacity 0.3s ease;"></div>
               <img src="team.png" alt="Razin Bin Robbany" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.7s ease; filter: grayscale(20%);" class="profile-img">
@@ -1293,6 +1294,7 @@ function aboutView() {
               <a href="mailto:razinmahmud200@gmail.com" style="color: var(--text-muted); font-size: 0.85rem; display: flex; align-items: center; gap: 0.5rem; text-decoration: none;"><i class="bx bx-envelope" style="color: var(--color-primary);"></i> razinmahmud200@gmail.com</a>
               <a href="https://wa.me/8801640910545" target="_blank" rel="noopener" style="color: var(--text-muted); font-size: 0.85rem; display: flex; align-items: center; gap: 0.5rem; text-decoration: none;"><i class="bx bxl-whatsapp" style="color: #25D366;"></i> +880 1640 910545</a>
             </div>
+          </div>
           </div>
         </div>
       </div>
@@ -2105,6 +2107,16 @@ function contactView() {
 // =========================================================================
 
 function initViewListeners(route, params) {
+  // About page: auto-sliding leadership team carousel
+  if (route === "about") {
+    const teamTrack = document.getElementById("team-track");
+    if (teamTrack && !teamTrack.dataset.cloned) {
+      // Duplicate the cards once so the CSS marquee loops seamlessly
+      teamTrack.innerHTML += teamTrack.innerHTML;
+      teamTrack.dataset.cloned = "true";
+    }
+  }
+
   // Home page or Service details AI slider logic
   if (route === "home" || (route === "services" && params === "ai-integration")) {
     const aiTrack = document.getElementById("ai-slider-track");
