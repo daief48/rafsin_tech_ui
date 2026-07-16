@@ -1199,55 +1199,100 @@ function aboutView() {
     <!-- Leadership - Animated Profile Cards -->
     <section class="section" style="background: linear-gradient(to bottom, transparent, rgba(255,255,255,0.02)); border-top: 1px solid var(--border-color);">
       <div class="container">
-        <div class="section-title-wrapper flex-between align-end mb-4 animate-slide-up">
-          <div>
-            <span class="section-tag">The Specialists</span>
-            <h2 style="font-size: 3rem;">Leadership Team</h2>
-          </div>
-          <a href="#careers" class="btn btn-secondary" style="display: none;">Join the Team</a>
+        <div class="section-title-wrapper text-center mb-4 animate-slide-up">
+          <span class="section-tag">The Specialists</span>
+          <h2 style="font-size: 3rem;">Leadership Team</h2>
         </div>
         
-        <div class="grid-3 gap-4" style="margin-top: 3rem;">
-          <div class="profile-card group animate-slide-up" style="animation-delay: 0.2s; position: relative;">
+        <div style="margin-top: 3rem; display: flex; flex-wrap: wrap; gap: 1.5rem; justify-content: center;">
+          <div class="profile-card group animate-slide-up" style="animation-delay: 0.1s; position: relative; width: calc(25% - 1.125rem); min-width: 250px;">
             <div class="profile-img-wrapper" style="overflow: hidden; border-radius: 24px; position: relative; margin-bottom: 1.5rem; aspect-ratio: 1/1;">
               <div class="overlay" style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent); z-index: 1; opacity: 0.6; transition: opacity 0.3s ease;"></div>
-              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80" alt="Tasnim Rifshin" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.7s ease; filter: grayscale(20%);" class="profile-img">
+              <img src="ceo.jpeg" alt="Md. Rahimul Islam Rifat" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.7s ease; filter: grayscale(20%);" class="profile-img">
               <div class="social-links" style="position: absolute; bottom: -50px; left: 0; right: 0; display: flex; justify-content: center; gap: 1rem; z-index: 2; transition: bottom 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);">
-                 <a href="#" class="social-icon"><i class="bx bxl-linkedin"></i></a>
-                 <a href="#" class="social-icon"><i class="bx bxl-github"></i></a>
+                 <a href="mailto:riftdxb@gmail.com" class="social-icon" title="Email"><i class="bx bx-envelope"></i></a>
+                 <a href="https://wa.me/8801521204485" target="_blank" rel="noopener" class="social-icon" title="WhatsApp"><i class="bx bxl-whatsapp"></i></a>
               </div>
             </div>
-            <h3 style="font-size: 1.5rem; margin-bottom: 0.25rem;">Tasnim Rifshin</h3>
-            <p style="color: var(--color-primary); font-weight: 600; margin-bottom: 1rem; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px;">Founder & CEO</p>
-            <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.6;">Ex-Systems Architect with 8+ years designing microservices and scaling cloud applications for international markets.</p>
+            <h3 style="font-size: 1.35rem; margin-bottom: 0.25rem;">Md. Rahimul Islam Rifat</h3>
+            <p style="color: var(--color-primary); font-weight: 600; margin-bottom: 1rem; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px;">Founder & CEO</p>
+            <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.6;">Drives the company's vision, strategy, and client partnerships — ensuring every project delivers real business impact.</p>
+            <div style="margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--border-color); display: flex; flex-direction: column; gap: 0.5rem;">
+              <a href="mailto:riftdxb@gmail.com" style="color: var(--text-muted); font-size: 0.85rem; display: flex; align-items: center; gap: 0.5rem; text-decoration: none;"><i class="bx bx-envelope" style="color: var(--color-primary);"></i> riftdxb@gmail.com</a>
+              <a href="https://wa.me/8801521204485" target="_blank" rel="noopener" style="color: var(--text-muted); font-size: 0.85rem; display: flex; align-items: center; gap: 0.5rem; text-decoration: none;"><i class="bx bxl-whatsapp" style="color: #25D366;"></i> +880 1521 204485</a>
+            </div>
           </div>
-          
-          <div class="profile-card group animate-slide-up" style="animation-delay: 0.4s; position: relative;">
+
+          <div class="profile-card group animate-slide-up" style="animation-delay: 0.2s; position: relative; width: calc(25% - 1.125rem); min-width: 250px;">
             <div class="profile-img-wrapper" style="overflow: hidden; border-radius: 24px; position: relative; margin-bottom: 1.5rem; aspect-ratio: 1/1;">
               <div class="overlay" style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent); z-index: 1; opacity: 0.6; transition: opacity 0.3s ease;"></div>
-              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80" alt="Alex Mercer" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.7s ease; filter: grayscale(20%);" class="profile-img">
+              <img src="h.jpeg" alt="Samiul Alam Himel" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.7s ease; filter: grayscale(20%);" class="profile-img">
               <div class="social-links" style="position: absolute; bottom: -50px; left: 0; right: 0; display: flex; justify-content: center; gap: 1rem; z-index: 2; transition: bottom 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);">
-                 <a href="#" class="social-icon"><i class="bx bxl-linkedin"></i></a>
-                 <a href="#" class="social-icon"><i class="bx bxl-twitter"></i></a>
+                 <a href="mailto:alamhpl11@gmail.com" class="social-icon" title="Email"><i class="bx bx-envelope"></i></a>
+                 <a href="https://wa.me/8801706636599" target="_blank" rel="noopener" class="social-icon" title="WhatsApp"><i class="bx bxl-whatsapp"></i></a>
               </div>
             </div>
-            <h3 style="font-size: 1.5rem; margin-bottom: 0.25rem;">Alex Mercer</h3>
-            <p style="color: var(--color-primary); font-weight: 600; margin-bottom: 1rem; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px;">Chief Technology Officer</p>
-            <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.6;">Database engineer specialized in distributed ledger technologies, high-throughput APIs, and Docker infrastructure.</p>
+            <h3 style="font-size: 1.35rem; margin-bottom: 0.25rem;">Samiul Alam Himel</h3>
+            <p style="color: var(--color-primary); font-weight: 600; margin-bottom: 1rem; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px;">Project Manager & Team Lead</p>
+            <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.6;">Owns project planning and delivery end-to-end, leading the team and keeping every milestone on schedule and on scope.</p>
+            <div style="margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--border-color); display: flex; flex-direction: column; gap: 0.5rem;">
+              <a href="mailto:alamhpl11@gmail.com" style="color: var(--text-muted); font-size: 0.85rem; display: flex; align-items: center; gap: 0.5rem; text-decoration: none;"><i class="bx bx-envelope" style="color: var(--color-primary);"></i> alamhpl11@gmail.com</a>
+              <a href="https://wa.me/8801706636599" target="_blank" rel="noopener" style="color: var(--text-muted); font-size: 0.85rem; display: flex; align-items: center; gap: 0.5rem; text-decoration: none;"><i class="bx bxl-whatsapp" style="color: #25D366;"></i> +880 1706 636599</a>
+            </div>
           </div>
-          
-          <div class="profile-card group animate-slide-up" style="animation-delay: 0.6s; position: relative;">
+
+          <div class="profile-card group animate-slide-up" style="animation-delay: 0.3s; position: relative; width: calc(25% - 1.125rem); min-width: 250px;">
             <div class="profile-img-wrapper" style="overflow: hidden; border-radius: 24px; position: relative; margin-bottom: 1.5rem; aspect-ratio: 1/1;">
               <div class="overlay" style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent); z-index: 1; opacity: 0.6; transition: opacity 0.3s ease;"></div>
-              <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=400&q=80" alt="Elena Rostova" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.7s ease; filter: grayscale(20%);" class="profile-img">
+              <img src="images/team/jubair-islam-daief.jpg" onerror="this.onerror=null;this.src='https://ui-avatars.com/api/?name=Jubair+Islam+Daief&size=400&background=1e293b&color=34d399&bold=true';" alt="Jubair Islam Daief" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.7s ease; filter: grayscale(20%);" class="profile-img">
               <div class="social-links" style="position: absolute; bottom: -50px; left: 0; right: 0; display: flex; justify-content: center; gap: 1rem; z-index: 2; transition: bottom 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);">
-                 <a href="#" class="social-icon"><i class="bx bxl-linkedin"></i></a>
-                 <a href="#" class="social-icon"><i class="bx bxl-dribbble"></i></a>
+                 <a href="mailto:daief20103948@gmail.com" class="social-icon" title="Email"><i class="bx bx-envelope"></i></a>
+                 <a href="https://wa.me/8801924529986" target="_blank" rel="noopener" class="social-icon" title="WhatsApp"><i class="bx bxl-whatsapp"></i></a>
               </div>
             </div>
-            <h3 style="font-size: 1.5rem; margin-bottom: 0.25rem;">Elena Rostova</h3>
-            <p style="color: var(--color-primary); font-weight: 600; margin-bottom: 1rem; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px;">Director of UI/UX</p>
-            <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.6;">Figma expert obsessed with building premium typography systems, interactive prototypes, and visual architectures.</p>
+            <h3 style="font-size: 1.35rem; margin-bottom: 0.25rem;">Jubair Islam Daief</h3>
+            <p style="color: var(--color-primary); font-weight: 600; margin-bottom: 1rem; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px;">Lead Developer — Web & Mobile</p>
+            <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.6;">Main developer behind our web and mobile applications, also managing the engineering team and technical direction.</p>
+            <div style="margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--border-color); display: flex; flex-direction: column; gap: 0.5rem;">
+              <a href="mailto:daief20103948@gmail.com" style="color: var(--text-muted); font-size: 0.85rem; display: flex; align-items: center; gap: 0.5rem; text-decoration: none;"><i class="bx bx-envelope" style="color: var(--color-primary);"></i> daief20103948@gmail.com</a>
+              <a href="https://wa.me/8801924529986" target="_blank" rel="noopener" style="color: var(--text-muted); font-size: 0.85rem; display: flex; align-items: center; gap: 0.5rem; text-decoration: none;"><i class="bx bxl-whatsapp" style="color: #25D366;"></i> +880 1924 529986</a>
+            </div>
+          </div>
+
+          <div class="profile-card group animate-slide-up" style="animation-delay: 0.4s; position: relative; width: calc(25% - 1.125rem); min-width: 250px;">
+            <div class="profile-img-wrapper" style="overflow: hidden; border-radius: 24px; position: relative; margin-bottom: 1.5rem; aspect-ratio: 1/1;">
+              <div class="overlay" style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent); z-index: 1; opacity: 0.6; transition: opacity 0.3s ease;"></div>
+              <img src="images/team/rabita-bhuiyan-oyshi.jpg" onerror="this.onerror=null;this.src='https://ui-avatars.com/api/?name=Rabita+Bhuiyan+Oyshi&size=400&background=1e293b&color=f472b6&bold=true';" alt="Rabita Bhuiyan Oyshi" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.7s ease; filter: grayscale(20%);" class="profile-img">
+              <div class="social-links" style="position: absolute; bottom: -50px; left: 0; right: 0; display: flex; justify-content: center; gap: 1rem; z-index: 2; transition: bottom 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);">
+                 <a href="mailto:rabitabhuiyan38@gmail.com" class="social-icon" title="Email"><i class="bx bx-envelope"></i></a>
+                 <a href="https://wa.me/8801971644093" target="_blank" rel="noopener" class="social-icon" title="WhatsApp"><i class="bx bxl-whatsapp"></i></a>
+              </div>
+            </div>
+            <h3 style="font-size: 1.35rem; margin-bottom: 0.25rem;">Rabita Bhuiyan Oyshi</h3>
+            <p style="color: var(--color-primary); font-weight: 600; margin-bottom: 1rem; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px;">HR & Operations</p>
+            <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.6;">Manages people operations, recruitment, and internal coordination — keeping the team organized and running smoothly.</p>
+            <div style="margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--border-color); display: flex; flex-direction: column; gap: 0.5rem;">
+              <a href="mailto:rabitabhuiyan38@gmail.com" style="color: var(--text-muted); font-size: 0.85rem; display: flex; align-items: center; gap: 0.5rem; text-decoration: none;"><i class="bx bx-envelope" style="color: var(--color-primary);"></i> rabitabhuiyan38@gmail.com</a>
+              <a href="https://wa.me/8801971644093" target="_blank" rel="noopener" style="color: var(--text-muted); font-size: 0.85rem; display: flex; align-items: center; gap: 0.5rem; text-decoration: none;"><i class="bx bxl-whatsapp" style="color: #25D366;"></i> +880 1971 644093</a>
+            </div>
+          </div>
+
+          <div class="profile-card group animate-slide-up" style="animation-delay: 0.5s; position: relative; width: calc(25% - 1.125rem); min-width: 250px;">
+            <div class="profile-img-wrapper" style="overflow: hidden; border-radius: 24px; position: relative; margin-bottom: 1.5rem; aspect-ratio: 1/1;">
+              <div class="overlay" style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent); z-index: 1; opacity: 0.6; transition: opacity 0.3s ease;"></div>
+              <img src="team.png" alt="Razin Bin Robbany" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.7s ease; filter: grayscale(20%);" class="profile-img">
+              <div class="social-links" style="position: absolute; bottom: -50px; left: 0; right: 0; display: flex; justify-content: center; gap: 1rem; z-index: 2; transition: bottom 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);">
+                 <a href="mailto:razinmahmud200@gmail.com" class="social-icon" title="Email"><i class="bx bx-envelope"></i></a>
+                 <a href="https://wa.me/8801640910545" target="_blank" rel="noopener" class="social-icon" title="WhatsApp"><i class="bx bxl-whatsapp"></i></a>
+              </div>
+            </div>
+            <h3 style="font-size: 1.35rem; margin-bottom: 0.25rem;">Razin Bin Robbany</h3>
+            <p style="color: var(--color-primary); font-weight: 600; margin-bottom: 1rem; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px;">Software Developer</p>
+            <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.6;">Builds and maintains product features across our projects, supporting the engineering team with clean, reliable code.</p>
+            <div style="margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--border-color); display: flex; flex-direction: column; gap: 0.5rem;">
+              <a href="mailto:razinmahmud200@gmail.com" style="color: var(--text-muted); font-size: 0.85rem; display: flex; align-items: center; gap: 0.5rem; text-decoration: none;"><i class="bx bx-envelope" style="color: var(--color-primary);"></i> razinmahmud200@gmail.com</a>
+              <a href="https://wa.me/8801640910545" target="_blank" rel="noopener" style="color: var(--text-muted); font-size: 0.85rem; display: flex; align-items: center; gap: 0.5rem; text-decoration: none;"><i class="bx bxl-whatsapp" style="color: #25D366;"></i> +880 1640 910545</a>
+            </div>
           </div>
         </div>
       </div>
@@ -1970,25 +2015,25 @@ function contactView() {
             </div>
 
             <div class="intent-contact-card">
-              <div class="icc-icon"><i class="bx bx-phone"></i></div>
+              <div class="icc-icon"><i class="bx bxl-whatsapp"></i></div>
               <div class="icc-text">
-                <h5>Hotline Channels</h5>
-                <a href="tel:+8801700000000">+880 1700 000000</a>
+                <h5>WhatsApp</h5>
+                <a href="https://wa.me/971523787068" target="_blank" rel="noopener">+971 52 378 7068</a>
               </div>
             </div>
-            
+
             <div class="intent-contact-card">
               <div class="icc-icon"><i class="bx bx-map"></i></div>
               <div class="icc-text">
-                <h5>Global HQ</h5>
-                <span>Road 12, Banani, Dhaka</span>
+                <h5>Head Office</h5>
+                <span>House 65, Road 11, Sector 7, Uttara, Dhaka, Bangladesh</span>
               </div>
             </div>
           </div>
           
           <div class="intent-map-wrapper">
              <iframe 
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3651.1090485324546!2d90.4045543153634!3d23.79158399357497!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c7a3f8b3d68d%3A0x6b8ec12efc4d4b15!2sBanani%2C%20Dhaka!5e0!3m2!1sen!2sbd!4v1655000000000!5m2!1sen!2sbd" 
+              src="https://maps.google.com/maps?q=House%2065%2C%20Road%2011%2C%20Sector%207%2C%20Uttara%2C%20Dhaka%2C%20Bangladesh&t=&z=16&ie=UTF8&iwloc=&output=embed"
               allowfullscreen="" 
               loading="lazy" 
               referrerpolicy="no-referrer-when-downgrade">
